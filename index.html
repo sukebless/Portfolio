@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Blessing Suke · Graphic Design Portfolio</title>
+<meta name="description" content="Graphic design portfolio of Blessing Suke — branding, print, social, and motion mockups." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='20' fill='%230f172a'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='64' fill='white'%3EBS%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0f172a;
+  --surface:#1e293b;
+  --muted:#94a3b8;
+  --text:#f8fafc;
+  --accent:#06b6d4;
+  --accent2:#a3e635;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:'Segoe UI',system-ui,Arial;color:var(--text);background:linear-gradient(180deg,#0f172a,#1e293b)}
+.container{width:min(1100px,94vw);margin:0 auto;padding:28px}
+.header{display:flex;align-items:center;gap:16px;animation:fadeIn 1s ease-out}
+.brand-badge{width:54px;height:54px;border-radius:10px;background:linear-gradient(135deg,var(--accent2),var(--accent));display:grid;place-items:center;color:#04111a;font-weight:800;box-shadow:0 0 12px rgba(6,182,212,.6)}
+.header h1{margin:0;font-size:22px}
+.header p{margin:0;color:var(--muted)}
+.controls{display:flex;gap:10px;margin-left:auto}
+.btn{padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.08);background:var(--surface);cursor:pointer;color:var(--text);transition:.3s}
+.btn:hover{transform:translateY(-2px);background:rgba(255,255,255,.08)}
+.btn-primary{background:linear-gradient(135deg,var(--accent2),var(--accent));color:#021113;border:none}
+.hero{display:grid;grid-template-columns:1fr 360px;gap:22px;margin-top:22px;animation:slideUp 1s ease-out}
+.intro{padding:22px;border-radius:16px;background:var(--surface);box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.intro h2{margin:0 0 8px}
+.grid-card{display:flex;flex-direction:column;gap:10px}
+.metrics{display:flex;gap:12px}
+.metric{background:#04111a;color:#fff;padding:12px;border-radius:10px;min-width:80px;text-align:center;transition:.3s}
+.metric:hover{transform:scale(1.05)}
+.panel{padding:16px;border-radius:12px;background:var(--surface);border:1px solid rgba(255,255,255,.06)}
+.filter-row{display:flex;gap:8px;flex-wrap:wrap}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.card{border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.08);background:var(--surface);cursor:pointer;display:flex;flex-direction:column;transition:.3s;opacity:0;transform:translateY(20px);animation:fadeInUp 0.6s forwards}
+.thumb{height: 300px;px;background:linear-gradient(135deg,#1e40af,#0284c7);display:grid;place-items:center;font-weight:700;color:#fff}
+.card:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 6px 20px rgba(0,0,0,.5)}
+.card .meta{padding:12px}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{padding:6px 8px;border-radius:999px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.06);color:var(--muted);font-size:13px}
+.footer{margin-top:30px;padding:18px;border-radius:12px;background:var(--surface);border:1px solid rgba(255,255,255,.06);display:flex;justify-content:space-between;align-items:center}
+dialog{border:none;border-radius:12px;padding:0;max-width:900px;width:calc(100% - 40px)}
+dialog::backdrop{background:rgba(2,6,23,.7)}
+.modal-hero{height:300px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#001113;font-weight:800}
+.modal-body{padding:18px}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes slideUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeInUp{to{opacity:1;transform:translateY(0)}}
+@media (max-width:900px){.hero{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.gallery{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand-badge">BS</div>
+      <div>
+        <h1>Blessing Suke — Graphic Designer</h1>
+        <p>Branding · Print · Social · Motion · Mockups</p>
+      </div>
+      <div class="controls">
+        <a class="btn" href="B Suke CV (2) (1).pdf" download>Download CV</a>
+        <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact</button>
+      </div>
+    </header>
+
+    <main class="hero">
+      <section class="intro">
+        <h2>Design that tells a story</h2>
+        <p style="color:var(--muted)">I craft brand identities, campaigns, publications, and social content that help people remember the message. I work fast with a clean process: research → concept → prototype → deliver.</p>
+        <div style="height:12px"></div>
+        <div class="grid-card">
+          <div class="metrics">
+            <div class="metric"><div style="font-size:18px">120+</div><div style="font-size:12px">Designs</div></div>
+            <div class="metric"><div style="font-size:18px">50+</div><div style="font-size:12px">Brands</div></div>
+            <div class="metric"><div style="font-size:18px">5+</div><div style="font-size:12px">Years</div></div>
+          </div>
+          <div style="height:10px"></div>
+          <div class="panel">
+            <strong>Featured:</strong> Brand identity for Classy Funerals · Social campaign for Grace Mondlana · Event posters & programs.
+          </div>
+        </div>
+      </section>
+
+      <aside style="display:flex;flex-direction:column;gap:12px">
+        <div class="panel">
+          <strong>Services</strong>
+          <ul style="margin:8px 0 0 18px;color:var(--muted)">
+            <li>Brand Identity & Logos</li>
+            <li>Print Collateral & Programs</li>
+            <li>Social Media Graphics & Templates</li>
+            <li>Presentation Design</li>
+            <li>Mockups & Motion GIFs</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <strong>Tools</strong>
+          <div class="tags" style="margin-top:8px">
+            <span class="tag">Adobe Illustrator</span>
+            <span class="tag">Photoshop</span>
+            <span class="tag">InDesign</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Canva</span>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <section style="margin-top:22px">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h2 style="margin:0">Portfolio</h2>
+        <div class="filter-row">
+          <button class="btn" onclick="filter('all')">All</button>
+          <button class="btn" onclick="filter('branding')">Branding</button>
+          <button class="btn" onclick="filter('print')">Print</button>
+          <button class="btn" onclick="filter('social')">Social</button>
+          <button class="btn" onclick="filter('motion')">Motion</button>
+        </div>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <!-- Example Project with Replaceable Image -->
+        <div class="card" data-tags="branding">
+          <img class="thumb" src="fishers.png.png" alt="Classy Funerals Brand" />
+          <div class="meta">
+            <h3>Daniel Lamola Ministries</h3>
+            <p>Logos, Posters, Banners, programme templated designed for Daniel Lamola Ministries.</p>
+            <div class="tags"><span class="tag">Branding</span><span class="tag">Print</span></div>
+          </div>
+        </div>
+
+        <div class="card" data-tags="social">
+          <img class="thumb" src="night.png" alt="Grace Mondlana Social Campaign" />
+          <div class="meta">
+            <h3>God`s Throne For All Nations</h3>
+            <p>Logos, Posters, Banners, programme templated designed for Daniel Lamola Ministries.</p>
+            <div class="tags"><span class="tag">Social</span><span class="tag">Branding</span></div>
+          </div>
+        </div>
+
+        <div class="card" data-tags="print">
+          <img class="thumb" src="final.png" alt="Memorial Program" />
+          <div class="meta">
+            <h3>Rising Stars generation</h3>
+            <p>Print-ready program layouts with photo treatment and typographic hierarchy.</p>
+            <div class="tags"><span class="tag">Print</span></div>
+          </div>
+        </div>
+
+        <div class="card" data-tags="motion">
+          <img class="thumb" src="book.png" alt="Animated Promo" />
+          <div class="meta">
+            <h3>Book Design</h3>
+            <p>Book design for first year university students.</p>
+            <div class="tags"><span class="tag">Book design</span><span class="tag">Social</span></div>
+          </div>
+        </div>
+
+        <div class="card" data-tags="branding">
+          <img class="thumb" src="logo.png" alt="AddProp Logo Concept" />
+          <div class="meta">
+            <h3>Logo Design</h3>
+            <p>Logo design with designated concepts.</p>
+            <div class="tags"><span class="tag">Branding</span></div>
+          </div>
+        </div>
+
+        <div class="card" data-tags="social">
+          <img class="thumb" src="disc.png" alt="YouTube Thumbnails" />
+          <div class="meta">
+            <h3>Channel Design</h3>
+            <p>Thumbnail system and channel art for a voice-over news channel concept.</p>
+            <div class="tags"><span class="tag">Social</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:22px">
+      <div class="footer">
+        <div>
+          <strong>Interested in a project?</strong>
+          <div style="color:var(--muted);margin-top:6px">
+            Email: <a href="mailto:sukeblessing2@gmail.com">sukeblessing2@gmail.com</a> · Phone: <a href="tel:+27728611911">+27 72 861 1911</a>
+          </div>
+        </div>
+        <div>
+          <a class="btn" href="https://www.behance.net/" target="_blank">Behance</a>
+          <a class="btn" href="https://dribbble.com/" target="_blank">Dribbble</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <dialog id="modal"></dialog>
+
+  <script>
+    // Filter function
+    function filter(tag){
+      const cards = document.querySelectorAll('#gallery .card');
+      cards.forEach(c=>{
+        if(tag==='all') c.style.display='flex';
+        else c.style.display = c.dataset.tags.includes(tag)?'flex':'none';
+      });
+    }
+
+    // Fade-in animation on scroll
+    const observer = new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){ entry.target.style.animationDelay = '0s'; entry.target.classList.add('animate'); }
+      });
+    },{threshold:0.1});
+    document.querySelectorAll('.card').forEach(card=>observer.observe(card));
+
+    // Card click to open modal
+    document.querySelectorAll('.card').forEach(card=>{
+      card.addEventListener('click', ()=>openModal(card));
+    });
+
+    function openModal(card){
+      const dlg = document.getElementById('modal');
+      dlg.innerHTML = `
+        <article>
+          <div class="modal-hero">${card.querySelector('h3').textContent}</div>
+          <div class="modal-body">
+            <header style="display:flex;justify-content:space-between;align-items:center"><h3>${card.querySelector('h3').textContent}</h3><button class='btn' onclick="document.getElementById('modal').close()">Close</button></header>
+            <p style="color:var(--muted)">${card.querySelector('p').textContent}</p>
+          </div>
+        </article>`;
+      dlg.showModal();
+    }
+  </script>
+</body>
+</html>
